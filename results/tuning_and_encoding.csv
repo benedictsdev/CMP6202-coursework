@@ -1,0 +1,4 @@
+Model,Accuracy,Macro F1,AUC,Recall Dropout,Recall Enrolled,Recall Graduate,Search CV macro F1,Best params
+Tuned Random Forest (balanced),0.7537,0.7082,0.8853,0.7007,0.5849,0.8484,0.7156,"{'n_estimators': 300, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': 16}"
+Tuned Gradient Boosting,0.7695,0.6983,0.8894,0.7465,0.4088,0.914,0.6984,"{'subsample': 0.7, 'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.1}"
+Balanced Random Forest + one-hot,0.7638,0.7105,0.8859,0.7218,0.5283,0.8756,,

@@ -1,0 +1,10 @@
+# Versions used to produce the reported results (Python 3.12 and 3.13 gave identical numbers).
+# Other recent versions should work; results can differ slightly across scikit-learn major versions.
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib>=1.4
+jupyter
+nbformat

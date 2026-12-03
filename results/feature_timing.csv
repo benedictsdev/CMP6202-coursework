@@ -1,0 +1,4 @@
+Information available,Features,Accuracy,Macro F1,AUC,Recall Dropout,Recall Enrolled,Recall Graduate
+All features (after semester 2),36,0.7593,0.7127,0.8845,0.7113,0.5723,0.8575
+Up to semester 1,30,0.7288,0.6708,0.859,0.6937,0.4654,0.8462
+At enrolment only,24,0.609,0.5509,0.7475,0.6232,0.327,0.7014
